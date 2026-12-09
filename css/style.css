@@ -194,6 +194,9 @@ body {
     background: white;
     width: 90%;
     max-width: 400px;
+    max-height: calc(100% - 2rem);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
     padding: 30px;
     border-radius: 25px;
     text-align: center;

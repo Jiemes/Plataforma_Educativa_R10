@@ -8,8 +8,8 @@
     <link rel="icon" type="image/png" href="assets/Logo_R10_GE.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=9.19.12">
-    <link rel="stylesheet" href="css/student.css?v=9.19.12">
+    <link rel="stylesheet" href="css/style.css?v=9.19.41">
+    <link rel="stylesheet" href="css/student.css?v=9.19.41">
     <!-- Firebase SDK -->
     <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
@@ -263,32 +263,36 @@
     <!-- MODAL ONBOARDING / TOUR -->
     <div id="tour-modal" class="modal hidden" style="z-index: 10000; background: rgba(15, 23, 42, 0.85);">
         <div class="modal-content" style="max-width: 500px; text-align: center; border-radius: 20px; overflow: hidden; padding: 0;">
-            <div style="background: linear-gradient(135deg, #2563eb, #10b981); padding: 40px 20px; color: white;">
-                <h2 style="font-size: 2rem; margin-bottom: 10px; font-weight: 900;">¡Bienvenido a R10!</h2>
-                <p style="font-size: 1.1rem; opacity: 0.9;">Tu plataforma de Formación Profesional.</p>
+            <div class="tour-scroll-content" tabindex="0" role="region" aria-label="Guía de bienvenida">
+                <div style="background: linear-gradient(135deg, #2563eb, #10b981); padding: 40px 20px; color: white;">
+                    <h2 style="font-size: 2rem; margin-bottom: 10px; font-weight: 900;">¡Bienvenido a R10!</h2>
+                    <p style="font-size: 1.1rem; opacity: 0.9;">Tu plataforma de Formación Profesional.</p>
+                </div>
+                <div style="padding: 30px 40px 0; text-align: left;">
+                    <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
+                        <div style="font-size: 2rem;">📚</div>
+                        <div>
+                            <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Mis Cursos</h4>
+                            <p style="color: #64748b; font-size: 0.95rem;">Aquí verás las aulas virtuales de los cursos en los que ya estás inscripto. Ingresa para ver las clases, subir actividades y ver tus notas.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
+                        <div style="font-size: 2rem;">🌟</div>
+                        <div>
+                            <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Vidriera de Cursos</h4>
+                            <p style="color: #64748b; font-size: 0.95rem;">En la parte inferior encontrarás los cursos con inscripción abierta. ¡Con un solo clic estarás anotado!</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
+                        <div style="font-size: 2rem;">⚙️</div>
+                        <div>
+                            <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Mis Datos</h4>
+                            <p style="color: #64748b; font-size: 0.95rem;">Usa el botón <b>👤 Mis datos</b> arriba a la derecha para actualizar tu información personal, documentos o contraseña en cualquier momento.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div style="padding: 30px 40px; text-align: left;">
-                <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
-                    <div style="font-size: 2rem;">📚</div>
-                    <div>
-                        <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Mis Cursos</h4>
-                        <p style="color: #64748b; font-size: 0.95rem;">Aquí verás las aulas virtuales de los cursos en los que ya estás inscripto. Ingresa para ver las clases, subir actividades y ver tus notas.</p>
-                    </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
-                    <div style="font-size: 2rem;">🌟</div>
-                    <div>
-                        <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Vidriera de Cursos</h4>
-                        <p style="color: #64748b; font-size: 0.95rem;">En la parte inferior encontrarás los cursos con inscripción abierta. ¡Con un solo clic estarás anotado!</p>
-                    </div>
-                </div>
-                <div style="display: flex; align-items: flex-start; gap: 15px; margin-bottom: 25px;">
-                    <div style="font-size: 2rem;">⚙️</div>
-                    <div>
-                        <h4 style="font-weight: 800; color: #1e293b; margin-bottom: 5px;">Mis Datos</h4>
-                        <p style="color: #64748b; font-size: 0.95rem;">Usa el botón <b>👤 Mis datos</b> arriba a la derecha para actualizar tu información personal, documentos o contraseña en cualquier momento.</p>
-                    </div>
-                </div>
+            <div class="tour-actions">
                 <button class="btn-primary" onclick="closeTour()" style="width: 100%; padding: 15px; font-size: 1.1rem; border-radius: 12px; margin-top: 10px;">¡Entendido, comencemos!</button>
             </div>
         </div>
